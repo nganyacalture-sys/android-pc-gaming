@@ -1,0 +1,75 @@
+CSS
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #080b12;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  padding: 22px;
+  background: #111827;
+  border-bottom: 2px solid #00e5ff;
+}
+
+h1 {
+  color: #00e5ff;
+  font-size: 24px;
+}
+
+main {
+  padding: 20px;
+}
+
+.hero {
+  padding: 30px 20px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #102b45, #17152d);
+}
+
+.hero h2 {
+  font-size: 32px;
+}
+
+input {
+  width: 100%;
+  padding: 15px;
+  margin: 20px 0;
+  border: 1px solid #333;
+  border-radius: 10px;
+  background: #151b27;
+  color: white;
+}
+
+.card {
+  padding: 18px;
+  margin: 12px 0;
+  border-radius: 13px;
+  background: #151b27;
+}
+
+.card h3 {
+  color: #00e5ff;
+}
+
+.tag {
+  color: #9ca3af;
+  font-size: 13px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-around;
+  padding: 17px;
+  background: #111827;
+}
+
+nav a {
+  color: #00e5ff;
+  text-decoration: none;
+}
