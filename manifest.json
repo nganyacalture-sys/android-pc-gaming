@@ -1,0 +1,11 @@
+
+{
+  "name": "ANDROID PC GAMING",
+  "short_name": "APG",
+  "description": "PC GAMING. ANDROID POWER.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#080b12",
+  "theme_color": "#00e5ff",
+  "orientation": "portrait"
+}
